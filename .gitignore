@@ -1,0 +1,10 @@
+build/*
+.vscode/*
+
+# ignore the configuration file for all VMs
+config.json
+
+# ignore the actual log files on each VM
+log_files/machine.*.log
+log_files/machine.*.output_log
+log_files/total_grep_output.log

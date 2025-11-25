@@ -1,0 +1,23 @@
+// This is a template for how a configuration file should be created for each VM. 
+// It is necessary that each VM has a configuration file in the root directory labeled "config.json"
+
+{
+    "Machine No": 0,
+    "Total Machines": 10,
+    "Introducer No": 1,
+    "Machine Config": [
+        {"No": 1, "HostName": "fa23-cs425-8901.cs.illinois.edu", "PORT":8080},
+        {"No": 2, "HostName": "fa23-cs425-8902.cs.illinois.edu", "PORT":8080},
+        {"No": 3, "HostName": "fa23-cs425-8903.cs.illinois.edu", "PORT":8080},
+        {"No": 4, "HostName": "fa23-cs425-8904.cs.illinois.edu", "PORT":8080},
+        {"No": 5, "HostName": "fa23-cs425-8905.cs.illinois.edu", "PORT":8080},
+        {"No": 6, "HostName": "fa23-cs425-8906.cs.illinois.edu", "PORT":8080},
+        {"No": 7, "HostName": "fa23-cs425-8907.cs.illinois.edu", "PORT":8080},
+        {"No": 8, "HostName": "fa23-cs425-8908.cs.illinois.edu", "PORT":8080},
+        {"No": 9, "HostName": "fa23-cs425-8909.cs.illinois.edu", "PORT":8080},
+        {"No": 10, "HostName": "fa23-cs425-8910.cs.illinois.edu", "PORT":8080}
+    ],
+    "Tgossip": 0.71,
+    "Tfail": 4.29,
+    "Tcleanup": 5
+}
